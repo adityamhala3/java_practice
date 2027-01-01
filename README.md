@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/adityamhala3/java_practice/tree/master/0832-flipping-an-image) |
 | [0877-stone-game](https://github.com/adityamhala3/java_practice/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/adityamhala3/java_practice/tree/master/0905-sort-array-by-parity) |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/adityamhala3/java_practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/adityamhala3/java_practice/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/adityamhala3/java_practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/adityamhala3/java_practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/adityamhala3/java_practice/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/adityamhala3/java_practice/tree/master/0905-sort-array-by-parity) |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/adityamhala3/java_practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/adityamhala3/java_practice/tree/master/1051-height-checker) |
 | [1331-rank-transform-of-an-array](https://github.com/adityamhala3/java_practice/tree/master/1331-rank-transform-of-an-array) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/adityamhala3/java_practice/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/adityamhala3/java_practice/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/adityamhala3/java_practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/adityamhala3/java_practice/tree/master/1512-number-of-good-pairs) |
@@ -224,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/adityamhala3/java_practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityamhala3/java_practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/adityamhala3/java_practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
 ## Number Theory
 |  |
 | ------- |
@@ -248,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityamhala3/java_practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adityamhala3/java_practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Quickselect
 |  |
@@ -304,4 +309,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/adityamhala3/java_practice/tree/master/0219-contains-duplicate-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/adityamhala3/java_practice/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
